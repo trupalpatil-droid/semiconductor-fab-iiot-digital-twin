@@ -207,3 +207,12 @@ docs/                        Deployment, security and validation notes
 - [Validation and known limitations](docs/VALIDATION.md) · [Publishing](docs/GITHUB.md)
 
 The consolidated source previously passed 47 Python regression tests and frontend behavior assertions in a Linux test environment. Native Windows/macOS launcher validation and full live cloud recovery testing remain separate deployment tasks. Physical integration is not commissioned. The source has no project-wide open-source license; third-party notices are preserved. Never commit credentials, live endpoints with secrets, private keys, runtime databases or personally identifying information.
+
+## Live Project Demonstration
+
+The following video demonstrates the end-to-end operation
+of the Semiconductor Fab IIoT Digital Twin, including
+factory simulation, edge intelligence, MQTT communication,
+Azure cloud storage and real-time dashboard monitoring.
+
+[Watch / Download Project Demonstration](https://github.com/trupalpatil-droid/semiconductor-fab-iiot-digital-twin/releases/tag/v1.0-demo)
