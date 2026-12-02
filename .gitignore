@@ -1,0 +1,40 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+# Runtime state and credentials
+.run/
+runtime/
+**/logs/*
+!**/logs/.gitkeep
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+passwords
+passwords.new
+# Local configuration overrides: keep checked-in examples credential-free.
+*.local.json
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Archives and local backup copies
+*.zip
+*_backup*/

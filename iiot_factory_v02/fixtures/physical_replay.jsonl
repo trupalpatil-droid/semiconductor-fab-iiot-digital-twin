@@ -1,0 +1,8 @@
+{"at_s":0,"asset_id":"CONV-P-01","source_seq":1,"data":{"belt_running":true,"pickup_present":false,"drive_fault":false},"source":"replay"}
+{"at_s":0,"asset_id":"ROBOT-P-01","source_seq":1,"data":{"robot_busy":false,"cycle_complete":false,"robot_fault":false},"source":"replay"}
+{"at_s":1,"asset_id":"ROBOT-P-01","source_seq":2,"data":{"robot_busy":true,"cycle_complete":false,"robot_fault":false},"source":"replay"}
+{"at_s":2,"asset_id":"ROBOT-P-01","source_seq":3,"data":{"robot_busy":false,"cycle_complete":true,"robot_fault":false},"source":"replay"}
+{"at_s":2.1,"asset_id":"ROBOT-P-01","source_seq":3,"data":{"robot_busy":false,"cycle_complete":true,"robot_fault":false},"source":"replay"}
+{"at_s":2.2,"asset_id":"ROBOT-P-01","source_seq":2,"data":{"robot_busy":true,"cycle_complete":false,"robot_fault":false},"source":"replay"}
+{"at_s":6,"asset_id":"CONV-P-01","source_seq":2,"data":{"belt_running":false,"pickup_present":true,"drive_fault":false},"source":"replay"}
+{"at_s":6,"asset_id":"ROBOT-P-01","source_seq":4,"data":{"robot_busy":false,"cycle_complete":true,"robot_fault":false},"source":"replay"}

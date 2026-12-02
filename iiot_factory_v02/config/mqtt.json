@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "host": "127.0.0.1",
+  "port": 1883,
+  "client_id": "factory01-edge",
+  "username": "edge",
+  "password_env": "IIOT_MQTT_PASSWORD",
+  "tls": false,
+  "ca_file": null,
+  "prefix": "iiot/factory01",
+  "live_qos": 0,
+  "history_qos": 1,
+  "event_qos": 1,
+  "critical_qos": 1,
+  "max_outbox_bytes": 2000000000
+}

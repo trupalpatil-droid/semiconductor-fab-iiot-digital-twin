@@ -1,0 +1,5 @@
+# Security and responsible deployment
+
+This is an academic industrial monitoring prototype, not safety-certified equipment control software. Run the local services on a trusted network. Keep passwords, tokens, SSH keys, broker persistence, SQLite journals and deployment-specific credentials out of version control. The included `.gitignore` is a convenience, not a secret scanner. Review staged files before committing; revoke and rotate any secret that was accidentally published.
+
+Use authenticated MQTT with separate publisher/subscriber roles. TLS is configurable but not enabled in the local example. Use HTTPS for cloud ingestion and read requests, separate read/write tokens, SSH key authentication and restrictive firewall rules. The simulation is not a production controller. The optional physical adapter requires commissioning; do not use it for machine control. For vulnerability reports, contact the repository maintainers privately; avoid posting credentials or sensitive logs in public issues.

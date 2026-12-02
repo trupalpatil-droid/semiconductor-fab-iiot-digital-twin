@@ -1,0 +1,36 @@
+{
+  "width_m": 48,
+  "depth_m": 28,
+  "seed": 5,
+  "tick_s": 0.02,
+  "run_s": 1800,
+  "agv_speed_mps": 0.8,
+  "agv_accel_mps2": 0.65,
+  "belt_speed_mps": 0.25,
+  "robot_transfer_s": 8,
+  "process_dwell_s": [
+    15,
+    30
+  ],
+  "initial_carriers": 20,
+  "stock_capacity": 12,
+  "telemetry_hz": 10,
+  "browser_hz": 20,
+  "initial_battery_percent": [
+    70,
+    100
+  ],
+  "low_battery_percent": 20,
+  "charge_target_percent": 90,
+  "charge_rate_percent_s": 0.12,
+  "battery_drain_percent_s": 0.012,
+  "physical_cell": "PROCESS-01",
+  "source": "simulated",
+  "continuous_mode": true,
+  "max_active_carriers": 20,
+  "carrier_arrival_interval_s": [
+    35,
+    55
+  ],
+  "completed_carrier_retention_s": 60
+}

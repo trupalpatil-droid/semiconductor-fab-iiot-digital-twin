@@ -1,0 +1,11 @@
+{
+  "host": "127.0.0.1",
+  "port": 1883,
+  "username": "application",
+  "password_env": "IIOT_APPLICATION_MQTT_PASSWORD",
+  "prefix": "iiot/factory01",
+  "client_id": "factory01-application",
+  "tls": false,
+  "ca_file": null,
+  "subscription_qos": 2
+}

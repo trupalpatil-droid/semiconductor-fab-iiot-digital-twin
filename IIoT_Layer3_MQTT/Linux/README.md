@@ -1,0 +1,3 @@
+# Linux / Raspberry Pi OS
+For Debian/Ubuntu/Raspberry Pi OS: `sudo apt update && sudo apt install mosquitto mosquitto-clients python3 python3-venv`. If installation automatically starts a system service, stop it with `sudo systemctl stop mosquitto` before using this foreground broker. Other distributions use their own package manager.
+From extracted package root run `bash Linux/setup.sh` once, then `bash Linux/start_broker.sh`. Keep terminal open, Ctrl+C to stop. `hostname -I` and `ip route` help identify the active LAN address. Allow port 1883 only from the private subnet/participating hosts if a firewall is enabled. Follow root README for edge configuration and tests. No need to install factory code on this computer.

@@ -1,0 +1,4 @@
+fastapi==0.128.2
+uvicorn==0.48.0
+websockets==16.0
+paho-mqtt==2.1.0

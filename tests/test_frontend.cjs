@@ -1,0 +1,23 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const path=require('path').join(__dirname,'..','IIoT_Layer5_Application','web','app.js');
+const code=fs.readFileSync(path,'utf8').split("document.addEventListener('click'")[0];
+const ctx=vm.createContext({console});vm.runInContext(code,ctx);
+vm.runInContext(`
+const assertTest=(x,msg)=>{if(!x)throw Error(msg);};
+const testAlarm={alarm_id:'A1',asset_id:'PROCESS-01',condition:'MOTOR_FAULT',classification:'ACTUAL',status:'ACTIVE',onset_s:1,incident_id:'I1'};
+assertTest(overviewAlarmBanner([])==='', 'zero hides');
+assertTest(overviewAlarmBanner([testAlarm]).includes('PROCESS-01')&&!overviewAlarmBanner([testAlarm]).includes('aria-expanded'), 'single visible');
+const two=[testAlarm,{...testAlarm,alarm_id:'A2',asset_id:'PROCESS-02'}];
+assertTest(overviewAlarmBanner(two).includes('Active alarms (2)')&&!overviewAlarmBanner(two).includes('data-alarm='),'collapsed multi');
+overviewAlarmExpanded=true;assertTest(overviewAlarmBanner(two).includes('data-alarm="A2"')&&overviewAlarmBanner(two).includes('aria-expanded="true"'),'expanded multi');
+assertTest(overviewAlarmBanner(two).includes('data-alarm="A1"'),'expansion persists');
+assertTest(!overviewAlarmBanner([])&&!overviewAlarmExpanded,'clear resets dropdown');
+let h=overview();assertTest(h.indexOf('Recent active incidents')<h.indexOf('Throughput trend')&&h.indexOf('Throughput trend')<h.indexOf('Production by simulation hour'),'order');
+assertTest(!h.includes('overview-alarm-banner'),'no alert when no data');
+data=state();data.alarms=[testAlarm];data.meta.fresh=true;data.meta.alarm_synchronized=true;wsOK=true;
+h=alarms();assertTest(h.indexOf('SUGGESTED OPERATOR ACTION')<h.indexOf('ALARM RECORD'),'alarm detail order');assertTest(h.includes('System Communication Errors')&&h.includes('Reset System Errors'),'system register retained');
+settings={layout:{cells:[{id:'PROCESS-01',name:'Lithography',x:8,y:24,robot:[8,22],belt:[9,22],dock:[8,20],conv_id:'CONV-01',robot_id:'ROBOT-01'}],bays:Array.from({length:12},(_,i)=>({id:'BAY-'+i,position:[5+i*3,14],station:'S'+Math.floor(i/3)}))}};
+data.assets=[{asset_id:'PROCESS-01',type:'process',fault_active:true},{asset_id:'CONV-01',type:'conveyor',fault_active:true},{asset_id:'ROBOT-01',type:'robot',fault_active:true}];
+h=factoryMap('',true);assertTest(h.includes('stroke="#d93036" stroke-width="3.5"'),'fault thickness');assertTest(h.includes('stroke="#d93036" stroke-width="3"'),'aux thickness');assertTest(!factoryMap().includes('stroke-width="3.5"'),'other maps unaffected');
+data.assets[0].fault_active=false;assertTest(!factoryMap('',true).includes('stroke-width="3.5"'),'cleared restores normal');
+`,ctx); console.log('Behavior assertions passed');

@@ -1,0 +1,1 @@
+{"host":"127.0.0.1","port":1883,"username":"storage","client_id":"factory01-storage","prefix":"iiot/factory01","tls":false,"ca_file":null}

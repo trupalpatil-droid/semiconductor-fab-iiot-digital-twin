@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "base_url": "https://YOUR-AZURE-HOSTNAME",
+  "token_env": "IIOT_HISTORY_TOKEN",
+  "timeout_s": 8,
+  "verify_tls": true
+}
